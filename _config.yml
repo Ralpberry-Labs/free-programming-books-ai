@@ -1,0 +1,6 @@
+title: "Free Programming Books: AI, Machine Learning, Deep Learning and LLMs (Legally Free)"
+description: "Free programming books for AI: an index of legally free books on machine learning, deep learning, LLMs, reinforcement learning, math for ML and data science, grouped by level. Official free editions only: author sites, open access, arXiv."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
